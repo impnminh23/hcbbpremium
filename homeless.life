@@ -1,2 +1,1 @@
---đã chuyển sang một script mới : getgenv().Key = ""
-loadstring(game:HttpGet("https://young-glitter-1b30.ngams1503.workers.dev/raw/d4dbcce5b43d46c974127706?loader=1&key=" .. game:GetService("HttpService"):UrlEncode(tostring(getgenv().Key or ""))))()--
+
